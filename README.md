@@ -45,7 +45,7 @@ Key design goals:
 
 ## 💻 My Setup
 
-- Self-hosted on Linux (Intel N100 mini PC)  
+- Self-hosted on Linux (Dell OptiPlex home server)  
 - Docker-based services  
 - n8n for automation orchestration  
 - Nextcloud for file storage and calendar integration  
